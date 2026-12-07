@@ -25,7 +25,8 @@
 <meta name="twitter:description" content="Five years competing. World Championship qualifiers in 2026. Six students from Canterbury on the road to VEX Worlds 2027 and now looking for partners.">
 <meta name="twitter:image" content="https://teamexe.co.uk/social-preview.jpg">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%230a0a0a'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='24' fill='%2300e5ff'>.exe</text></svg>">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.png" type="image/png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -221,6 +222,13 @@
     word-break: break-word;
   }
   .hero-title .accent { color: var(--accent); }
+  .hero-logo {
+    display: block;
+    height: clamp(1.9rem, 8.2vw, 7.5rem);
+    width: auto;
+    max-width: 100%;
+    margin-bottom: 0.5rem;
+  }
   .hero-title .stroke {
     -webkit-text-stroke: 1.5px var(--white);
     color: transparent;
@@ -857,7 +865,7 @@
   <div class="hero-glow" aria-hidden="true"></div>
   <p class="hero-tag">VEX Robotics in Canterbury, Kent</p>
   <h1 class="hero-title">
-    <span class="accent">.exe</span><br>
+    <img src="exelogo.png" alt=".exe" class="hero-logo">
     <span class="stroke">Robotics</span>
   </h1>
   <p class="hero-sub">An independent student robotics team from Canterbury, competing to represent the UK at the VEX Robotics World Championship 2027.</p>
