@@ -36,7 +36,7 @@
     --black: #0a0a0a;
     --white: #f4f2ee;
     --accent: #00e5ff;
-    --accent2: #ffc14d;         
+    --accent2: #ffc14d;
     --mid: #1a1a1a;
     --border: rgba(255,255,255,0.08);
     --text-muted: rgba(244,242,238,0.72);
@@ -126,11 +126,18 @@
     border-bottom: 1px solid var(--border);
   }
   .nav-logo {
+    display: flex;
+    align-items: center;
     font-family: var(--mono);
     font-size: 1.1rem;
     color: var(--accent);
     letter-spacing: 0.05em;
     text-decoration: none;
+  }
+  .nav-logo .logo-img {
+    height: 32px;
+    width: auto;
+    display: block;
   }
   .nav-links { display: flex; gap: 2.5rem; list-style: none; }
   .nav-links a {
@@ -826,7 +833,7 @@
 <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
 
 <nav aria-label="Primary">
-  <a href="#hero" class="nav-logo">.exe</a>
+  <a href="#hero" class="nav-logo"><img src="exelogo.png" alt="Team .exe" class="logo-img"></a>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
     <span></span><span></span><span></span>
   </button>
